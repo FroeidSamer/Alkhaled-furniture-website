@@ -3,20 +3,21 @@
 **Live Demo:** https://alkhaledfurniture.com
 
 ## 📋 Project Overview
-Modern furniture business website with clean, professional UI and comprehensive product/service presentation.
+Modern furniture business website developed using WordPress with a clean user interface and responsive design for product and service presentation.
 
 ## 🎯 Features
-- ✅ Modern UI/UX design
+- ✅ Modern UI/UX
 - ✅ Product showcase & gallery
 - ✅ Service presentation
-- ✅ Mobile responsive
-- ✅ Contact & inquiry forms
+- ✅ Mobile responsive design
+- ✅ Contact forms
 - ✅ Social media integration
 
 ## 🛠 Technologies Used
-- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap/Tailwind
-- **Design:** Responsive & mobile-first approach
-- **Performance:** Optimized images & caching
+- Platform: WordPress
+- Frontend: HTML5, CSS3, JavaScript
+- Design: Responsive & Mobile-first
+- Optimization: Image optimization & caching
 
 ## 📸 Screenshots
 <img width="1902" height="912" alt="1" src="https://github.com/user-attachments/assets/7a9a9f6f-fed3-4a51-9d7f-f7f4bd5a3273" />
@@ -28,24 +29,26 @@ Modern furniture business website with clean, professional UI and comprehensive 
 <img width="1907" height="921" alt="7" src="https://github.com/user-attachments/assets/b6459536-2f21-48e2-a534-506aa1d10f57" />
 <img width="1900" height="917" alt="8" src="https://github.com/user-attachments/assets/68575bd6-d377-4885-a404-eee0801455bc" />
 
-
+## 📝 Project Details
+- Client: Al Khaled Furniture
+- Type: Furniture Business Website
+- Duration: [Add Real Duration]
 
 ## 🎨 Design Highlights
-- Modern, clean interface
-- Professional color scheme
-- Intuitive navigation
-- Fast loading times
-- Accessibility compliant
+- Clean modern interface
+- Professional branding
+- Easy navigation
+- Mobile-friendly experience
+- Performance optimization
 
 ## 🔗 Links
-- **Live Website:** https://alkhaledfurniture.com
-- **Portfolio:** https://froeid-portfolio.vercel.app
+- Live Website: https://alkhaledfurniture.com
 
 ## 👨‍💻 Author
-**Froeid Samer** - Frontend & WordPress Developer
-- Email: froeidsamer@gmail.com
-- LinkedIn: https://www.linkedin.com/in/froeid-samer-9a50a9300/
-- Portfolio: https://froeid-portfolio.vercel.app
+Froeid Samer  
+Frontend & WordPress Developer
+
+LinkedIn: https://www.linkedin.com/in/froeid-samer-9a50a9300/
 
 ## 📄 License
-This project is proprietary. All rights reserved.
+Proprietary project — All rights reserved.
